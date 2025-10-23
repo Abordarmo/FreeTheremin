@@ -1,0 +1,43 @@
+Vai ter 2 modos: Navegação e Edição
+
+Apertar e soltar depende do modo:
+	- Se Navegação: Avança p/ próx. item
+	- Se Edição: Avança p/ próx. dado / valor
+
+Toque duplo rápido altera a página
+
+Apertar e segurar o botão alterna entre os modos
+
+Tanto os itens da interface quanto os dados / valores atuam de forma cíclica!!!
+
+Valores possiveís:
+	página - Código:
+		Root: C C# D D# E F F# G G# A A# B
+
+		Scale: 
+			Free, Chorma, Ionian, Dorian, 
+			Phrygi, Lydian, Mixlyd, Aeolia, 
+'			Locrian, mHarm, mMelo, MBlues, 
+			mBlues, Dim, ComDim, MPenta, mPenta
+
+		Octave: 0 .. 5
+
+		Range: 0 .. 3
+
+	página - MIDI:
+		Channel: 0 .. 15
+
+		CC L: 0 .. 16
+
+		CC R: 0 .. 16
+
+	página - Sensor:
+		L Base: 5 .. 25cm
+
+		L Range: 5 .. 25cm
+
+		R Base: 5 .. 25cm
+
+		R Range: 5 .. 25cm
+
+
